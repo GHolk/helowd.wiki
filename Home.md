@@ -1,1 +1,1 @@
-Welcome to the helowd wiki!
+Welcome to the [helowd](helowd) wiki!
